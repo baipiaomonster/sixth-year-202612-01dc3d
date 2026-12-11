@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "ack": "TASK_ACK_v6_art_skies_d",
+  "tool": "image_gen__imagegen",
+  "generation_calls": 2,
+  "sequential": true,
+  "transparent_background": false,
+  "encoding": {
+    "format": "WEBP",
+    "quality": 91,
+    "method": 6,
+    "resize": false
+  },
+  "assets": [
+    {
+      "target": "/Users/bytedance/Documents/ChatGPT/daily/anniversary-film-20261110/game-app/public/art/v6/sky_L5.webp",
+      "source": "/Users/bytedance/.codex/generated_images/01a251a3-35bd-7e30-9594-030168d3436c/exec-8533dd59-8377-4be2-a991-f0989068dc5b.png",
+      "prompt": "Use case: stylized-concept. Asset type: 2:1 seamless 360 equirectangular panorama environment texture for a game sky, output 2048x1024. Queenstown-inspired NZ alpine summer blue sky fluffy cream clouds, far turquoise lake and darkblue jagged mountains at lower edge, serene peach sunlight; premium painterly stylized game art. No people no parachutes no words. Continuous horizontal edges; left and right edges match for spherical wrapping. Keep distant mountains and lake confined to a low horizon, the sky dominates. No border, no labels, no watermark.",
+      "builtinimagegen": true,
+      "sha256": "dd41e87b02fd8149f93a9c108ff6eb578a8b6b84607f6f0400bf294ac2db672c",
+      "source_sha256": "4475b09bb66c2b83ca468d1fbcf8a58eecdc8f96828e26216629a301bdbe0700",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 189500,
+      "preview": "/Users/bytedance/Documents/ChatGPT/daily/anniversary-film-20261110/game-app/public/art/v6/v6_art_skies_d/exec-8533dd59-8377-4be2-a991-f0989068dc5b.4475b09bb66c.context.jpg",
+      "preview_bytes": 246390,
+      "visual_check": "Summer blue sky, cream peach-lit clouds and distant turquoise lake with low mountains; no people, parachutes, words or watermark observed."
+    },
+    {
+      "target": "/Users/bytedance/Documents/ChatGPT/daily/anniversary-film-20261110/game-app/public/art/v6/sky_L6.webp",
+      "source": "/Users/bytedance/.codex/generated_images/01a251a3-35bd-7e30-9594-030168d3436c/exec-7b93ab39-0789-49a0-9756-8ee276a82ed9.png",
+      "prompt": "Use case: stylized-concept. Asset type: 2:1 seamless 360 equirectangular panorama environment texture for a game sky, output 2048x1024. Imaginary winter alpine lake dream, cyan lavender snow mountains low horizon, pale icy blue star specked sky, soft pink northern glow and ivory clouds, premium painterly stylized game art. No people no words. Continuous horizontal edges; left and right edges match for spherical wrapping. Keep distant snow mountains and lake confined to a low horizon, the sky dominates. No border, no labels, no watermark.",
+      "builtinimagegen": true,
+      "sha256": "f693356fac0903809792b97149f3aac22784c1c56242cc790950fa5cb0c6c14e",
+      "source_sha256": "a12ce12538560a4d11a5fda5cb6fab1d44fb7dd8e69bf5733324ab1827a303e3",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 149910,
+      "preview": "/Users/bytedance/Documents/ChatGPT/daily/anniversary-film-20261110/game-app/public/art/v6/v6_art_skies_d/exec-7b93ab39-0789-49a0-9756-8ee276a82ed9.a12ce1253856.context.jpg",
+      "preview_bytes": 210238,
+      "visual_check": "Icy blue star-specked sky, pink aurora, ivory clouds, low lavender snow mountains and lake; no people, words or watermark observed."
+    }
+  ],
+  "checks": {
+    "webp_decode": "passed",
+    "aspect_ratio": "2:1",
+    "visual_review": "Both prepared 1600x800 JPEG previews inspected",
+    "preview_size": "Each under 384 KiB",
+    "originals": "Preserved"
+  },
+  "limitations": [
+    "Both completed generation results were withheld by PAYLOAD_GUARD; original PNGs were recovered from this child session directory without repeating generation.",
+    "Requested 2048x1024; generated dimensions are 1774x887 and were preserved during format conversion.",
+    "Continuous horizontal edges were requested; exact seamless spherical wrapping and poles have not been validated in the game runtime."
+  ]
+}

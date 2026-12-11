@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="L1 水族馆道具层">
+  <defs>
+    <radialGradient id="jellyGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb7e2" stop-opacity=".34"/>
+      <stop offset="100%" stop-color="#ff77c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="jelly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,192,229,.65)"/>
+      <stop offset="100%" stop-color="rgba(111,86,201,.20)"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="1165" cy="582" rx="245" ry="120" fill="url(#jellyGlow)"/>
+  <path d="M970 600 C985 530 1070 492 1165 492 C1260 492 1340 530 1355 600 C1260 626 1070 626 970 600 Z" fill="url(#jelly)"/>
+  <path d="M970 600 C1070 626 1260 626 1355 600 C1340 622 1262 642 1162 642 C1067 642 984 622 970 600 Z" fill="rgba(255,209,238,.26)"/>
+  <g stroke="rgba(255,196,236,.42)" fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M1015 640 C1005 685 1020 725 995 765"/>
+    <path d="M1075 645 C1075 694 1055 729 1080 774"/>
+    <path d="M1140 648 C1150 700 1125 734 1150 784"/>
+    <path d="M1205 645 C1215 692 1195 730 1220 772"/>
+    <path d="M1270 640 C1280 684 1265 722 1290 765"/>
+  </g>
+  <g fill="rgba(109,206,255,.18)">
+    <path d="M390 930 C425 870 372 810 418 746 C455 805 415 866 452 930 Z"/>
+    <path d="M575 965 C610 900 550 840 600 770 C640 835 592 900 632 965 Z"/>
+    <path d="M1730 915 C1765 855 1715 795 1760 730 C1795 790 1755 850 1795 915 Z"/>
+  </g>
+  <g stroke="rgba(150,226,255,.22)" stroke-width="3" fill="none">
+    <path d="M250 760 C330 715 380 760 450 715"/>
+    <path d="M260 850 C350 800 400 850 490 802"/>
+    <path d="M1480 810 C1570 760 1625 815 1715 762"/>
+    <path d="M1505 885 C1590 840 1645 893 1730 842"/>
+  </g>
+</svg>

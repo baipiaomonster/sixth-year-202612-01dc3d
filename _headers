@@ -1,0 +1,16 @@
+/*
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: frame-ancestors *
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/art/*
+  Cache-Control: public, max-age=604800
+
+/media/*
+  Accept-Ranges: bytes
+  Cache-Control: public, max-age=604800
+  Access-Control-Allow-Origin: *

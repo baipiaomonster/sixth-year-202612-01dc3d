@@ -1,0 +1,940 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-11-23T03:56:55+0800",
+  "canvas": [
+    320,
+    480
+  ],
+  "baseline": 448,
+  "assets": [
+    {
+      "id": "yangyang_0",
+      "source": "public/art/ai/sprites/yangyang_0.png",
+      "sourceSheet": "public/art/ai/raw/hero_yangyang_sheet.jpg",
+      "semantic": "walk",
+      "frameIndex": 0,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 346,
+      "originalCellBBox": [
+        75,
+        29,
+        265,
+        370
+      ],
+      "sha256": "e0074af7a71761f3f600656cde3a138aa4c7eda37e4fa827edecd7fca0de3a5b"
+    },
+    {
+      "id": "yangyang_1",
+      "source": "public/art/ai/sprites/yangyang_1.png",
+      "sourceSheet": "public/art/ai/raw/hero_yangyang_sheet.jpg",
+      "semantic": "walk",
+      "frameIndex": 1,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 346,
+      "originalCellBBox": [
+        80,
+        33,
+        249,
+        370
+      ],
+      "sha256": "87607d8710c1e83aee204996d0c181a6be17dc1d957a51de97e5a664cbad278f"
+    },
+    {
+      "id": "yangyang_2",
+      "source": "public/art/ai/sprites/yangyang_2.png",
+      "sourceSheet": "public/art/ai/raw/hero_yangyang_sheet.jpg",
+      "semantic": "walk",
+      "frameIndex": 2,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 346,
+      "originalCellBBox": [
+        98,
+        29,
+        243,
+        372
+      ],
+      "sha256": "e9f8a2289748f790df54271d2282093b32f7cfe9e1219b260edae3abc97fe2eb"
+    },
+    {
+      "id": "yangyang_3",
+      "source": "public/art/ai/sprites/yangyang_3.png",
+      "sourceSheet": "public/art/ai/raw/hero_yangyang_sheet.jpg",
+      "semantic": "walk",
+      "frameIndex": 3,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 346,
+      "originalCellBBox": [
+        66,
+        27,
+        279,
+        369
+      ],
+      "sha256": "a0fa33a77e71733c1ba01bd26abcdfac6ee96a7cc970084490bec18ff1d59289"
+    },
+    {
+      "id": "yangyang_4",
+      "source": "public/art/ai/sprites/yangyang_4.png",
+      "sourceSheet": "public/art/ai/raw/hero_yangyang_sheet.jpg",
+      "semantic": "idle",
+      "frameIndex": 4,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 346,
+      "originalCellBBox": [
+        82,
+        19,
+        238,
+        369
+      ],
+      "sha256": "3b4b5f484009b360a6927d057bdb768baa630cdc507bbd201b78690e098c21ed"
+    },
+    {
+      "id": "yangyang_5",
+      "source": "public/art/ai/sprites/yangyang_5.png",
+      "sourceSheet": "public/art/ai/raw/hero_yangyang_sheet.jpg",
+      "semantic": "lamp_wave",
+      "frameIndex": 5,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 346,
+      "originalCellBBox": [
+        77,
+        19,
+        306,
+        369
+      ],
+      "sha256": "e7d13365eb28f82d373f581bf045504d626a3f773268b5b27c40493ac32e126b"
+    },
+    {
+      "id": "yangyang_6",
+      "source": "public/art/ai/sprites/yangyang_6.png",
+      "sourceSheet": "public/art/ai/raw/hero_yangyang_sheet.jpg",
+      "semantic": "suitcase_cup",
+      "frameIndex": 6,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 346,
+      "originalCellBBox": [
+        97,
+        19,
+        255,
+        369
+      ],
+      "sha256": "fa9c36d49d3216b66bbe254160a3b300b04460f310bad9b5ff5c1d0c7dc35a2e"
+    },
+    {
+      "id": "yangyang_7",
+      "source": "public/art/ai/sprites/yangyang_7.png",
+      "sourceSheet": "public/art/ai/raw/hero_yangyang_sheet.jpg",
+      "semantic": "celebration",
+      "frameIndex": 7,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 346,
+      "originalCellBBox": [
+        72,
+        18,
+        289,
+        368
+      ],
+      "sha256": "f836743fb0b0ee19669763229f199ee0219f9a1148ab9b12ee87def32c3c0685"
+    },
+    {
+      "id": "zhaobao_0",
+      "source": "public/art/ai/sprites/zhaobao_0.png",
+      "sourceSheet": "public/art/ai/raw/hero_zhaobao_sheet.jpg",
+      "semantic": "walk",
+      "frameIndex": 0,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 339,
+      "originalCellBBox": [
+        83,
+        29,
+        228,
+        374
+      ],
+      "sha256": "dfcbd7b6664c620780b64e37482f55409cff1b6ec00009956ddd52ef97d81ca8"
+    },
+    {
+      "id": "zhaobao_1",
+      "source": "public/art/ai/sprites/zhaobao_1.png",
+      "sourceSheet": "public/art/ai/raw/hero_zhaobao_sheet.jpg",
+      "semantic": "walk",
+      "frameIndex": 1,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 339,
+      "originalCellBBox": [
+        97,
+        35,
+        251,
+        374
+      ],
+      "sha256": "e179449b4cb6471d1b60aa098e7f3c348983ca51508826f3bf310e8f1fef272f"
+    },
+    {
+      "id": "zhaobao_2",
+      "source": "public/art/ai/sprites/zhaobao_2.png",
+      "sourceSheet": "public/art/ai/raw/hero_zhaobao_sheet.jpg",
+      "semantic": "walk",
+      "frameIndex": 2,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 339,
+      "originalCellBBox": [
+        107,
+        25,
+        225,
+        374
+      ],
+      "sha256": "049438a66e6d5b1fd7ec34afdcb08740c7cf5111a4b19635b97f41ca2cda28f0"
+    },
+    {
+      "id": "zhaobao_3",
+      "source": "public/art/ai/sprites/zhaobao_3.png",
+      "sourceSheet": "public/art/ai/raw/hero_zhaobao_sheet.jpg",
+      "semantic": "walk",
+      "frameIndex": 3,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 339,
+      "originalCellBBox": [
+        113,
+        24,
+        266,
+        373
+      ],
+      "sha256": "81b36c87f7ea016f2b44b4ae892c50a98bef28454f3c01a8d8e12c28742049ce"
+    },
+    {
+      "id": "zhaobao_4",
+      "source": "public/art/ai/sprites/zhaobao_4.png",
+      "sourceSheet": "public/art/ai/raw/hero_zhaobao_sheet.jpg",
+      "semantic": "idle",
+      "frameIndex": 4,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 339,
+      "originalCellBBox": [
+        87,
+        27,
+        201,
+        366
+      ],
+      "sha256": "bb01e259718c6c917283ad968f54994e5135e0d254b08f239429d71ec65a059c"
+    },
+    {
+      "id": "zhaobao_5",
+      "source": "public/art/ai/sprites/zhaobao_5.png",
+      "sourceSheet": "public/art/ai/raw/hero_zhaobao_sheet.jpg",
+      "semantic": "lamp_wave",
+      "frameIndex": 5,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 339,
+      "originalCellBBox": [
+        111,
+        27,
+        250,
+        363
+      ],
+      "sha256": "251cd6c46788af9a4dbabd6ef1f3a24157720a820f846256f8d3f40096cf076e"
+    },
+    {
+      "id": "zhaobao_6",
+      "source": "public/art/ai/sprites/zhaobao_6.png",
+      "sourceSheet": "public/art/ai/raw/hero_zhaobao_sheet.jpg",
+      "semantic": "suitcase_cup",
+      "frameIndex": 6,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 339,
+      "originalCellBBox": [
+        101,
+        27,
+        248,
+        365
+      ],
+      "sha256": "b391ce2b3c6eeaae75eba71b5ce5652ef0a2c297dd28bed0130e97c0b59bf293"
+    },
+    {
+      "id": "zhaobao_7",
+      "source": "public/art/ai/sprites/zhaobao_7.png",
+      "sourceSheet": "public/art/ai/raw/hero_zhaobao_sheet.jpg",
+      "semantic": "celebration",
+      "frameIndex": 7,
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "baseline1080": 448,
+      "bodyScaleHeight": 339,
+      "originalCellBBox": [
+        125,
+        27,
+        259,
+        363
+      ],
+      "sha256": "73543ddd862d1165041d4d5c08a4be495e380524e5abccef934f27254f331028"
+    },
+    {
+      "id": "jelly",
+      "source": "public/art/ai/sprites/jelly.png",
+      "sourceSheet": "public/art/ai/L1_jellyfish_crystal_rgba.png",
+      "semantic": "left",
+      "canvas": [
+        836,
+        941
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        836,
+        941
+      ],
+      "sha256": "b57908bf88b089848cc0216264b38abb880b6121da1f72d07afdde93046f4101"
+    },
+    {
+      "id": "crystal",
+      "source": "public/art/ai/sprites/crystal.png",
+      "sourceSheet": "public/art/ai/L1_jellyfish_crystal_rgba.png",
+      "semantic": "right",
+      "canvas": [
+        836,
+        941
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        836,
+        941
+      ],
+      "sha256": "750101154a1b0486913ebb467346f76a736d7630672d268fc363b61e0027bc41"
+    },
+    {
+      "id": "father",
+      "source": "public/art/ai/sprites/father.png",
+      "sourceSheet": "public/art/ai/L3_parents_rgba.png",
+      "semantic": "idle",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "3475e666db2ffa6ce7d2534073c53d1f7e61039556eb843086dffebcf913fc2e",
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "mother",
+      "source": "public/art/ai/sprites/mother.png",
+      "sourceSheet": "public/art/ai/L3_parents_rgba.png",
+      "semantic": "idle",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "957155c1d07a227bd573e7222ff69c5109ffc5b74c6029ab3e888c8e74758b49",
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "relic_L1",
+      "source": "public/art/ai/sprites/relic_L1.png",
+      "sourceSheet": "public/art/ai/relics_sheet_rgba.png",
+      "semantic": "L1",
+      "canvas": [
+        537,
+        470
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        537,
+        470
+      ],
+      "sha256": "dbfdf8644076d55a01a2af0355a5e4bef38544169c69eb8564dc631824edad0a"
+    },
+    {
+      "id": "relic_L2",
+      "source": "public/art/ai/sprites/relic_L2.png",
+      "sourceSheet": "public/art/ai/relics_sheet_rgba.png",
+      "semantic": "L2",
+      "canvas": [
+        537,
+        470
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        537,
+        470
+      ],
+      "sha256": "c47e609b2ecd9c9099ffa148af883436351c30ff39dede620753587fa52c63e8"
+    },
+    {
+      "id": "relic_L3",
+      "source": "public/art/ai/sprites/relic_L3.png",
+      "sourceSheet": "public/art/ai/relics_sheet_rgba.png",
+      "semantic": "L3",
+      "canvas": [
+        479,
+        460
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        479,
+        460
+      ],
+      "sha256": "2750991a75e9b0fa8cb00237826f39e92aaae5ec29d454786481c7f3d8279811"
+    },
+    {
+      "id": "relic_L4",
+      "source": "public/art/ai/sprites/relic_L4.png",
+      "sourceSheet": "public/art/ai/relics_sheet_rgba.png",
+      "semantic": "L4",
+      "canvas": [
+        444,
+        459
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        444,
+        459
+      ],
+      "sha256": "9ba00d574636f3c823e082b13cc0f5c797d4cd9939a2af027e58e15e555fb4b6"
+    },
+    {
+      "id": "relic_L5",
+      "source": "public/art/ai/sprites/relic_L5.png",
+      "sourceSheet": "public/art/ai/relics_sheet_rgba.png",
+      "semantic": "L5",
+      "canvas": [
+        552,
+        445
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        552,
+        445
+      ],
+      "sha256": "24959590de52e14f5793077c68357d00fb569f27469b417a5241737d4dcbde65"
+    },
+    {
+      "id": "relic_L6",
+      "source": "public/art/ai/sprites/relic_L6.png",
+      "sourceSheet": "public/art/ai/relics_sheet_rgba.png",
+      "semantic": "L6",
+      "canvas": [
+        518,
+        457
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        518,
+        457
+      ],
+      "sha256": "33b23a3214c93efa7a7dd6d499792d1e09f356e807eb9369ec7e545c8cd98f0b"
+    },
+    {
+      "id": "foreground",
+      "source": "public/art/ai/sprites/foreground.png",
+      "sourceSheet": "public/art/ai/L3_taihang_fg_rgba.png",
+      "semantic": "movable_foreground",
+      "canvas": [
+        1672,
+        941
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        1672,
+        941
+      ],
+      "sha256": "0ec4a674f353507c683dcc29987ed67911b69aa08e32ce6d2e30da387a488f84"
+    },
+    {
+      "id": "father_0",
+      "source": "public/art/ai/sprites/father_0.png",
+      "sourceSheet": "public/art/ai/parents_walk_sheet_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "ca5ed72a235e9da89277d8497b43026d329ec15e740b1caf4a567608ea47be24",
+      "frameIndex": 0,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "father_1",
+      "source": "public/art/ai/sprites/father_1.png",
+      "sourceSheet": "public/art/ai/parents_walk_sheet_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "542558126c114c7f590791daafd185fb78042d68225ad53c0dd1b6fc2c78eb9c",
+      "frameIndex": 1,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "father_2",
+      "source": "public/art/ai/sprites/father_2.png",
+      "sourceSheet": "public/art/ai/parents_walk_sheet_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "d6f5dc83e80b5ad9ddea76453e456dce66ff3b081a573ba98b5d50ab227f4205",
+      "frameIndex": 2,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "father_3",
+      "source": "public/art/ai/sprites/father_3.png",
+      "sourceSheet": "public/art/ai/parents_walk_sheet_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "735789b191e1011eea5a84a3b122b819d7d9f1715d18dde1f9c87a2337d0a366",
+      "frameIndex": 3,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "mother_0",
+      "source": "public/art/ai/sprites/mother_0.png",
+      "sourceSheet": "public/art/ai/parents_walk_sheet_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "db0abdf92533b8099c1d93e5e74ca0028a1dfa356b66974887a3673a3ff0f410",
+      "frameIndex": 0,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "mother_1",
+      "source": "public/art/ai/sprites/mother_1.png",
+      "sourceSheet": "public/art/ai/parents_walk_sheet_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "5716b25bd27a652273be3f189b78e7c13540cb8ee7722f972405d325487f5fb2",
+      "frameIndex": 1,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "mother_2",
+      "source": "public/art/ai/sprites/mother_2.png",
+      "sourceSheet": "public/art/ai/parents_walk_sheet_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "1a00f4850da15a0e8d80428579246494c0d992a019aca384e83d19e80353f7b5",
+      "frameIndex": 2,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "mother_3",
+      "source": "public/art/ai/sprites/mother_3.png",
+      "sourceSheet": "public/art/ai/parents_walk_sheet_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "a85b8a417732c6a1fc5ad4e32940270825483a89f020ceedfb42a79a9098f22b",
+      "frameIndex": 3,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "yangyang_suitcase_0",
+      "source": "public/art/ai/sprites/yangyang_suitcase_0.png",
+      "sourceSheet": "public/art/ai/yangyang_suitcase_walk_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "041ef480f81aec95205fde14c14b0f3e5a7893838c647ab012d1540c341d0dee",
+      "frameIndex": 0,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "yangyang_suitcase_1",
+      "source": "public/art/ai/sprites/yangyang_suitcase_1.png",
+      "sourceSheet": "public/art/ai/yangyang_suitcase_walk_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "f02752859c0a568d8d7b4311cb67254c8a1143c65d3b4cb0e91bdd200f0be98f",
+      "frameIndex": 1,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "yangyang_suitcase_2",
+      "source": "public/art/ai/sprites/yangyang_suitcase_2.png",
+      "sourceSheet": "public/art/ai/yangyang_suitcase_walk_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "6700e7ad22e53cd11b0ca7f6bf55ae52806959df3a06408fc62430be7ec8d997",
+      "frameIndex": 2,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    },
+    {
+      "id": "yangyang_suitcase_3",
+      "source": "public/art/ai/sprites/yangyang_suitcase_3.png",
+      "sourceSheet": "public/art/ai/yangyang_suitcase_walk_rgba.png",
+      "semantic": "walk",
+      "canvas": [
+        320,
+        480
+      ],
+      "anchor1080": [
+        0,
+        0
+      ],
+      "size1080": [
+        320,
+        480
+      ],
+      "sha256": "1e811bd7ace021d2d2e25850300ee195b58a6323fa057f0fc9fb9572ac1fce80",
+      "frameIndex": 3,
+      "baseline1080": 448,
+      "bodyScaleHeight": 346
+    }
+  ],
+  "preview": {
+    "source": "public/art/ai/sprites/hero_contact_sheet.png",
+    "sha256": "3d21a500fbc4a8fcea32838230d753900f2a148a888c84ed402e0af50248104b"
+  }
+}

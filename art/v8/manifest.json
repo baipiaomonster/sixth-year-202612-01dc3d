@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "version": "V8",
+  "pipeline": "native GPT alpha -> silhouette isolation -> approved mirror/jump replacement -> shared uniform scale -> foot-centred atlas",
+  "sources": {
+    "zhaobao_ocean": {
+      "path": "public/art/v8/sources/zhaobao_ocean_gpt.png",
+      "sha256": "b4a7490a0649d54aa4d35f14d0f17d95be20e52b33c523bd3846411b392199a1",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "zhaobao_ground": {
+      "path": "public/art/v8/sources/zhaobao_ground_gpt.png",
+      "sha256": "24555bcbda6c6d74cd8e4b69ce5412458b0e7e839d7b37c4e410bc77f9e5f426",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "yangyang_ocean": {
+      "path": "public/art/v8/sources/yangyang_ocean_gpt.png",
+      "sha256": "f3c7979064bd5e7b05c0572f619bc2a005621d46c329d747d7b508d8f3eae944",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "yangyang_ocean_jump": {
+      "path": "public/art/v8/sources/yangyang_ocean_jump_gpt.png",
+      "sha256": "919bc420c71773dc721f6ce89d967f3ffeb583389a025b40b7ff9b4ef32d1080",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "yangyang_ground": {
+      "path": "public/art/v8/sources/yangyang_ground_gpt.png",
+      "sha256": "e575271d4030f0f7b9b33a68aab21226f29788e58a13db7fe9cf9c1e043db021",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    }
+  },
+  "assets": [
+    {
+      "file": "char_zhaobao_ocean_v8.png",
+      "columns": 3,
+      "rows": 2,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "7bc476a01626e863a7ce38b31a81cb10ea4cce141a412787a689df54ae27e676",
+      "source": "zhaobao_ocean",
+      "frameOrder": [
+        "leftStroke",
+        "centerGlide",
+        "rightStroke",
+        "lowDive",
+        "rearTorpedo",
+        "rearDolphinJump"
+      ],
+      "transforms": [
+        {
+          "frame": 0,
+          "operation": "horizontal mirror",
+          "reason": "user-approved alternating left/right stroke"
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "height": 473,
+          "width": 187,
+          "uniformScale": 0.9259962049335864,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 1,
+          "height": 462,
+          "width": 354,
+          "uniformScale": 0.9259962049335864,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 2,
+          "height": 474,
+          "width": 185,
+          "uniformScale": 0.9259962049335864,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 3,
+          "height": 293,
+          "width": 160,
+          "uniformScale": 0.9259962049335864,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 4,
+          "height": 488,
+          "width": 145,
+          "uniformScale": 0.9259962049335864,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 5,
+          "height": 368,
+          "width": 323,
+          "uniformScale": 0.9259962049335864,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        }
+      ]
+    },
+    {
+      "file": "char_zhaobao_ground_v8.png",
+      "columns": 3,
+      "rows": 1,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "f4dd2be00568fecaf7f4571288eef9750300d3711fa4f58ecdc0bd9e7c910cca",
+      "source": "zhaobao_ground",
+      "frameOrder": [
+        "rearSlide",
+        "rearCrouch",
+        "rearJump"
+      ],
+      "transforms": [],
+      "frames": [
+        {
+          "frame": 0,
+          "height": 217,
+          "width": 251,
+          "uniformScale": 0.4524876670310431,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 1,
+          "height": 245,
+          "width": 204,
+          "uniformScale": 0.4524876670310431,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 2,
+          "height": 269,
+          "width": 244,
+          "uniformScale": 0.4524876670310431,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        }
+      ]
+    },
+    {
+      "file": "char_yangyang_ocean_v8.png",
+      "columns": 3,
+      "rows": 2,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "b212a8ebc6b0e76d93d19806ca5bf6516b5ba26f14fd88c9b8fb7c78d467a222",
+      "source": "yangyang_ocean",
+      "frameOrder": [
+        "leftStroke",
+        "centerGlide",
+        "rightStroke",
+        "lowDive",
+        "rearTorpedo",
+        "rearDolphinJump"
+      ],
+      "transforms": [
+        {
+          "frame": 0,
+          "operation": "horizontal mirror",
+          "reason": "user-approved alternating left/right stroke"
+        },
+        {
+          "frame": 5,
+          "operation": "replace with separately generated rear jump, uniformly resampled",
+          "source": "yangyang_ocean_jump",
+          "reason": "remove incorrectly generated skirt without altering other five poses"
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "height": 471,
+          "width": 190,
+          "uniformScale": 1.0264950243741902,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 1,
+          "height": 467,
+          "width": 355,
+          "uniformScale": 1.0264950243741902,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 2,
+          "height": 474,
+          "width": 194,
+          "uniformScale": 1.0264950243741902,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 3,
+          "height": 345,
+          "width": 157,
+          "uniformScale": 1.0264950243741902,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 4,
+          "height": 487,
+          "width": 139,
+          "uniformScale": 1.0264950243741902,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 5,
+          "height": 462,
+          "width": 341,
+          "uniformScale": 1.0264950243741902,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        }
+      ]
+    },
+    {
+      "file": "char_yangyang_ground_v8.png",
+      "columns": 3,
+      "rows": 1,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "e5453a70f3101da3021b1e286aa87be0857aea83f047432a9bfbf8df8ff46ed4",
+      "source": "yangyang_ground",
+      "frameOrder": [
+        "rearSlide",
+        "rearCrouch",
+        "rearJump"
+      ],
+      "transforms": [],
+      "frames": [
+        {
+          "frame": 0,
+          "height": 239,
+          "width": 279,
+          "uniformScale": 0.4541086231649711,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 1,
+          "height": 244,
+          "width": 222,
+          "uniformScale": 0.4541086231649711,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        },
+        {
+          "frame": 2,
+          "height": 266,
+          "width": 232,
+          "uniformScale": 0.4541086231649711,
+          "silhouette": "actual drawn pose; no anisotropic scaling"
+        }
+      ]
+    }
+  ],
+  "groundAnchor": [
+    0.5,
+    0.015625
+  ],
+  "noAnisotropicScaling": true,
+  "updatedIn": "V19-gpt-image-jump-replacement"
+}

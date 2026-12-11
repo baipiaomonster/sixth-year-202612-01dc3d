@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "task_ack": "TASK_ACK_v6_art_skies_c",
+  "child_thread_id": "01a251a3-2683-7902-8d0e-f5c914de5061",
+  "tool": "builtinimagegen",
+  "generation_calls": 2,
+  "execution": "sequential; one fresh generation per asset; no retries",
+  "transparent_background": false,
+  "conversion": {"library": "PIL", "format": "WEBP", "quality": 91, "method": 6, "mode": "RGB", "resized": false},
+  "assets": [
+    {
+      "target": "public/art/v6/sky_L3.webp",
+      "source": "/Users/bytedance/.codex/generated_images/01a251a3-2683-7902-8d0e-f5c914de5061/exec-5f8ceae0-5391-40ae-8a0e-1cbfeb9b0d6b.png",
+      "prompt": "Use case: stylized-concept. Create one game sky environment texture: 2:1 seamless 360 equirectangular panorama environment texture; jade green distant Taihang cliffs and green stepped mountains under soft pale teal sky and apricot warm morning light, ivory cloud seas at lower edge; premium painterly stylized game art; no people, no text, no foreground objects, continuous left right edges. Exact wide 2:1 panorama composition, a single full-bleed environment map, calm soft upper sky for overhead environment. No borders, no watermark.",
+      "generator": "builtinimagegen",
+      "dimensions": [1774, 887],
+      "bytes": 145416,
+      "sha256": "ab1d2905af31d1932f661235bb7e97077d40288c5f2b37d6fbf1d8753a0d35dd",
+      "source_sha256": "30b5ed261f49ec6d7fda53366f88f6fa6199471533637ba52a705f520739d648",
+      "preview": "public/art/v6/v6_art_skies_c/previews/exec-5f8ceae0-5391-40ae-8a0e-1cbfeb9b0d6b.30b5ed261f49.context.jpg",
+      "preview_bytes": 188645,
+      "preview_dimensions": [1600, 800],
+      "visual_check": "Viewed prepared JPEG: painterly jade stepped cliffs, teal sky, apricot morning light, ivory cloud sea; no people, text or foreground props visible.",
+      "decode_ok": true,
+      "edge_mean_absolute_difference_rgb": [4.43, 2.89, 2.76]
+    },
+    {
+      "target": "public/art/v6/sky_L4.webp",
+      "source": "/Users/bytedance/.codex/generated_images/01a251a3-2683-7902-8d0e-f5c914de5061/exec-3e1b7a6f-71d5-4a3c-903c-21a26897a50b.png",
+      "prompt": "Use case: stylized-concept. Create one game sky environment texture: 2:1 seamless 360 equirectangular panorama environment texture; quiet dreamy sunlit green forest canopy far silhouettes around lower edge, dappled gold summer light, pastel sage mint blue sky overhead; premium painterly stylized storybook game art; no geographic names no people no text no car, continuous horizontal edges. Exact wide 2:1 panorama composition, a single full-bleed environment map, calm soft upper sky for overhead environment. No foreground objects, no borders, no watermark.",
+      "generator": "builtinimagegen",
+      "dimensions": [1774, 887],
+      "bytes": 144676,
+      "sha256": "c6eb3f8e4a2956fbb0c626223252ed9ac73f8057c50c900fe1f20af902b45f7d",
+      "source_sha256": "af2d278bf7f1ae4188b70566ef6527bdbf67c8c9a96c5083c006a39966de09cd",
+      "preview": "public/art/v6/v6_art_skies_c/previews/exec-3e1b7a6f-71d5-4a3c-903c-21a26897a50b.af2d278bf7f1.context.jpg",
+      "preview_bytes": 193528,
+      "preview_dimensions": [1600, 800],
+      "visual_check": "Viewed prepared JPEG: distant green forest canopy along lower edge, gold summer sunlight, pastel mint blue sky; no people, text, names, car or foreground props visible.",
+      "decode_ok": true,
+      "edge_mean_absolute_difference_rgb": [5.31, 2.88, 4.49]
+    }
+  ],
+  "limitations": [
+    "Both imagegen calls completed and saved source PNGs, but full media returns were withheld by PAYLOAD_GUARD because serialized tool results exceeded 2 MiB. Existing generated outputs were recovered without regenerating.",
+    "Both final files have exact 2:1 dimensions. Pixel edge values are close but not identical; seamless wrap and equirectangular pole behavior have not been validated in the game renderer.",
+    "No game code or main manifest changed. No external publication."
+  ]
+}

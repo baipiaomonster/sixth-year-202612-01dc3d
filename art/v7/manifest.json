@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "pipeline": "GPT Image native alpha -> connected silhouette extraction -> alpha dust removal -> consistent swim scale -> foot-centred atlas",
+  "referenceSources": [
+    "public/art/character-reference.png",
+    "../v7/rebuild/film88/art/aquarium_cartoon_gpt.png",
+    "../v7/rebuild/film88/art/forest_cartoon_gpt.png"
+  ],
+  "sources": {
+    "zhaobao_sheet": {
+      "path": "public/art/v7/sources/zhaobao_sheet_gpt.png",
+      "sha256": "e9aca53fce7103365dd92885fda49cdf19fab2cfd994aeed5844912ad3d5ba7b",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "yangyang_sheet": {
+      "path": "public/art/v7/sources/yangyang_sheet_gpt.png",
+      "sha256": "fab6a5acd0901582507725a3971e283e08bc7f48159aba6c8ecf11120a945c98",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "zhaobao_swim": {
+      "path": "public/art/v7/sources/zhaobao_swim_gpt.png",
+      "sha256": "c88ae70ed77b23ceb4aea96713080a5a12608b477d173c1ef9f73da17e09a66e",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "yangyang_swim": {
+      "path": "public/art/v7/sources/yangyang_swim_gpt.png",
+      "sha256": "4ff725a3ca4885cd179f5dc809a1cd8c5fe7c9466fd2560a08ad1835ba25ca79",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "parents_sheet": {
+      "path": "public/art/v7/sources/parents_sheet_gpt.png",
+      "sha256": "ae098c9fd17a6ee5ec58f78b0b6cab6d9012bd1ef3454c5cf8f03f3b3efdfe39",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    },
+    "instructor": {
+      "path": "public/art/v7/sources/instructor_gpt.png",
+      "sha256": "57a929dff2cbe6fa935ec6ac0c1a1cba241e627e466d4ec0d4f5b425ae378b76",
+      "generator": "Codex built-in GPT Image",
+      "creativeSourceUnmodified": true
+    }
+  },
+  "assets": [
+    {
+      "file": "char_zhaobao_sheet.png",
+      "columns": 3,
+      "rows": 2,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "0f69c9d918d0dd952f025cf80752c69c04380aab870b4350df4101361f425254",
+      "source": "zhaobao_sheet"
+    },
+    {
+      "file": "char_yangyang_sheet.png",
+      "columns": 3,
+      "rows": 2,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "9286a086c80e750e42b4263d66e527ce1a8f7e5fd758cce70a02d5315a7323e9",
+      "source": "yangyang_sheet"
+    },
+    {
+      "file": "char_zhaobao_swim.png",
+      "columns": 3,
+      "rows": 2,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "61c4a0614fb6a9ff16b2c982ec0b48e19908909df514fa506acca8af1a7d3296",
+      "source": "zhaobao_swim"
+    },
+    {
+      "file": "char_yangyang_swim.png",
+      "columns": 3,
+      "rows": 2,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "94c558354a8acd7e100c45abdaa8356c8cb8a96299e0e92e9589934a993a583f",
+      "source": "yangyang_swim"
+    },
+    {
+      "file": "char_parents_sheet.png",
+      "columns": 3,
+      "rows": 2,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "25f7d514781478da3e87f14820d2e721193b313bb3649b889d78a0e9af72bb99",
+      "source": "parents_sheet"
+    },
+    {
+      "file": "char_instructor.png",
+      "columns": 1,
+      "rows": 1,
+      "cell": [
+        384,
+        512
+      ],
+      "sha256": "ac3297757e397dc6114b21266491e8416b87949eef2c970143b508b9d20f62ee",
+      "source": "instructor"
+    },
+    {
+      "file": "portrait_zhaobao.png",
+      "derivedFrom": "char_zhaobao_sheet.png",
+      "sha256": "43ff188992d4a0fd94bfbc5e5b1a241d336b439bc1ff9e65d5b1ee8eca329077"
+    },
+    {
+      "file": "portrait_yangyang.png",
+      "derivedFrom": "char_yangyang_sheet.png",
+      "sha256": "a722766197ab3fd9bacd2e87535976336b15ecbe661bb241777d17a52fbc9a24"
+    },
+    {
+      "file": "orca_companion.png",
+      "generator": "Codex built-in GPT Image",
+      "sha256": "433bbf5c9b75f5c8bcc7b2e9355de99d3446b6956335a0fe085d1a64be87496a"
+    },
+    {
+      "file": "ocean_backdrop.png",
+      "generator": "Codex built-in GPT Image",
+      "sha256": "b3159df6ab56e73796554ffee9978f3e71d4f7826fe521d088d442f111eda980"
+    },
+    {
+      "file": "l2_shangrao_backdrop.png",
+      "kind": "background",
+      "sha256": "c9357fa7c439d50161f371efddbb85240fd2567b75367aa1fea840daf2bb543e",
+      "generator": "Codex built-in GPT Image",
+      "wave": 2,
+      "source": "/Users/bytedance/.codex/generated_images/01a253d8-2e78-7cf2-a88c-3c4515c57de5/exec-85f40e63-35c0-423c-8b96-57bb139bfeea.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "l2_lantern_anchor.png",
+      "kind": "sprite",
+      "sha256": "51269e1be815c1a9981b0b17dbc561a869ab3b69fe745f39ee95cf5fe7ec7be2",
+      "generator": "Codex built-in GPT Image",
+      "wave": 2,
+      "source": "/Users/bytedance/.codex/generated_images/01a253d8-2e78-7cf2-a88c-3c4515c57de5/exec-0c1ef6b4-85b7-4304-a9a7-a3ecab507b5b.png",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "file": "l3_airport_backdrop.png",
+      "kind": "background",
+      "sha256": "7d418b99982e248bc7efe84d894c821174d7df7079f6f35fd6d0face3e8378d9",
+      "generator": "Codex built-in GPT Image",
+      "wave": 2,
+      "source": "/Users/bytedance/.codex/generated_images/01a253d8-2e78-7cf2-a88c-3c4515c57de5/exec-570d903a-053c-4fff-9929-48646a6545da.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "l3_livingroom_window.png",
+      "kind": "background",
+      "sha256": "029e09006c3eba9e142a785b3c79727a381eef882d6d42a9478d492df0cf4456",
+      "generator": "Codex built-in GPT Image",
+      "wave": 2,
+      "source": "/Users/bytedance/.codex/generated_images/01a253d8-2e78-7cf2-a88c-3c4515c57de5/exec-bb8cf70d-56ad-4915-b620-e9a0f5bbee71.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "l3_taihang_backdrop.png",
+      "kind": "background",
+      "sha256": "0d65888c0a6bfd57c567777a522d42d710c3d61d7bf99cb219a435e2912811a4",
+      "generator": "Codex built-in GPT Image",
+      "wave": 2,
+      "source": "/Users/bytedance/.codex/generated_images/01a253d8-2e78-7cf2-a88c-3c4515c57de5/exec-1b32320a-70c8-4530-aa9d-95a2c5017195.png",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "l4_forest_road_backdrop.png",
+      "kind": "background",
+      "generator": "Codex built-in GPT Image",
+      "source": "/Users/bytedance/.codex/generated_images/01a253f6-e65a-7df1-8b3c-bb0567e693a3/exec-fa8e690a-e274-427f-bcf5-1173f34e02c7.png",
+      "sha256": "a1de7f180127fcabd3ff539542c1eefb514882fe59237c723c0c129d52554193",
+      "wave": 3
+    },
+    {
+      "file": "l5_yangyang_skydive.png",
+      "kind": "sprite",
+      "generator": "Codex built-in GPT Image",
+      "source": "/Users/bytedance/.codex/generated_images/01a253f6-e65a-7df1-8b3c-bb0567e693a3/exec-53d75fba-46cd-49e6-80ee-f0f3b1113f65.png",
+      "sha256": "b9b66772c00865fd203c75c9e04ede7490598ceef5784c646b1fc8604124e046",
+      "wave": 3
+    },
+    {
+      "file": "l5_sky_clouds_backdrop.png",
+      "kind": "background",
+      "generator": "Codex built-in GPT Image",
+      "source": "/Users/bytedance/.codex/generated_images/01a253f6-e65a-7df1-8b3c-bb0567e693a3/exec-d5771454-ad4d-4f7c-bb60-ea3457f00d57.png",
+      "sha256": "9b093119800482d6d8c472344f6daa97b63174c8daa7f05ee89d9441b3b9f562",
+      "wave": 3
+    },
+    {
+      "file": "l5_meadow_backdrop.png",
+      "kind": "background",
+      "generator": "Codex built-in GPT Image",
+      "source": "/Users/bytedance/.codex/generated_images/01a253f6-e65a-7df1-8b3c-bb0567e693a3/exec-d976ef73-f12e-4a46-8058-16208e0921dd.png",
+      "sha256": "531a48979fb985dbbbfc6dda6f8576ef996e4d37f03b3bd1431ba98794013f15",
+      "wave": 3
+    },
+    {
+      "file": "l5_teddy_bear.png",
+      "kind": "sprite",
+      "generator": "Codex built-in GPT Image",
+      "source": "/Users/bytedance/.codex/generated_images/01a253f6-e65a-7df1-8b3c-bb0567e693a3/exec-3e0c6592-b0a7-4d09-89f6-bd71455ad405.png",
+      "sha256": "7dd5801a0d0763d37fbc1969c4bd88c9958e49cc7086bd4ff9b6efda9a7a0172",
+      "wave": 3
+    },
+    {
+      "file": "l6_snow_mountain_backdrop.png",
+      "kind": "background",
+      "generator": "Codex built-in GPT Image",
+      "source": "/Users/bytedance/.codex/generated_images/01a253f6-e65a-7df1-8b3c-bb0567e693a3/exec-5b7949b6-851d-4877-b5df-a863264aa05c.png",
+      "sha256": "d24ab115cc4ab897d84f20909eaa530ded3af9976f11d8187fe8554a31b02638",
+      "wave": 3
+    }
+  ],
+  "frameOrder": {
+    "main": [
+      "front",
+      "back",
+      "left",
+      "right",
+      "jump",
+      "celebrate"
+    ],
+    "swim": [
+      "stroke1",
+      "stroke2",
+      "stroke3",
+      "frontSwim",
+      "dash",
+      "jump"
+    ],
+    "parents": [
+      "fatherFront",
+      "fatherBack",
+      "fatherSide",
+      "motherFront",
+      "motherBack",
+      "motherSide"
+    ]
+  },
+  "groundAnchor": [
+    0.5,
+    0.015625
+  ]
+}

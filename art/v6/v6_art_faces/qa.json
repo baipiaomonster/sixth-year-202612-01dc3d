@@ -1,0 +1,18 @@
+{
+  "status": "partial_acceptance",
+  "generated_assets": 4,
+  "builtin_calls": 4,
+  "regeneration_calls": 0,
+  "visual_review": "All four images inspected; face features only, four expressions, no heads/hair/body/text; material subjects correct.",
+  "faces": {
+    "format": "RGBA PNG copied byte-for-byte from originals",
+    "dimensions": [2172, 724],
+    "limitation": "Generated aspect ratio 3:1 instead of requested 4:1; not four square cells. Exact identity match is approximate, not guaranteed. No resizing/cropping performed."
+  },
+  "materials": {
+    "format": "WebP quality 91, 1254 x 1254",
+    "limitation": "Seamless repetition has not been verified. Roof texture includes visible baked joint shading and decorative ceramic motifs. Oak is more saturated honey than pale."
+  },
+  "checks": ["Pillow decode and verify passed for all four targets", "SHA-256 source and target recorded in provenance.json", "Face alpha extrema and transparent pixel counts recorded", "Prepared JPEG previews below 384 KiB"],
+  "integration": "Parent owns integration and final runtime acceptance. No game code or shared manifest changed."
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="L1 前景水草与微粒">
+  <defs>
+    <linearGradient id="fgFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04101f" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#04101f" stop-opacity=".50"/>
+    </linearGradient>
+  </defs>
+  <g opacity=".68">
+    <path d="M30 1080 C70 970 12 885 90 785 C138 884 80 970 122 1080 Z" fill="rgba(13,66,91,.68)"/>
+    <path d="M150 1080 C200 955 140 870 225 760 C270 875 205 955 255 1080 Z" fill="rgba(12,72,86,.55)"/>
+    <path d="M1880 1080 C1835 970 1905 880 1825 775 C1775 880 1845 965 1795 1080 Z" fill="rgba(13,66,91,.68)"/>
+    <path d="M1745 1080 C1700 955 1775 865 1690 755 C1645 875 1715 955 1665 1080 Z" fill="rgba(12,72,86,.55)"/>
+  </g>
+  <g fill="rgba(190,239,255,.34)">
+    <circle cx="210" cy="820" r="2.6"/><circle cx="350" cy="740" r="2"/><circle cx="520" cy="850" r="2.8"/>
+    <circle cx="700" cy="900" r="2"/><circle cx="950" cy="870" r="2.5"/><circle cx="1180" cy="880" r="2.2"/>
+    <circle cx="1430" cy="830" r="2.8"/><circle cx="1640" cy="900" r="2"/><circle cx="1820" cy="800" r="2.6"/>
+  </g>
+  <rect width="1920" height="1080" fill="url(#fgFade)" opacity=".48"/>
+</svg>

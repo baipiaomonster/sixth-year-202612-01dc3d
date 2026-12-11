@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="L1 深靛蓝水族馆背景">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071531"/>
+      <stop offset="44%" stop-color="#0b2350"/>
+      <stop offset="100%" stop-color="#061834"/>
+    </linearGradient>
+    <radialGradient id="archGlow" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#5fc7ff" stop-opacity=".36"/>
+      <stop offset="70%" stop-color="#2b68b8" stop-opacity=".10"/>
+      <stop offset="100%" stop-color="#071531" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bde8ff" stop-opacity=".25"/>
+      <stop offset="100%" stop-color="#bde8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#water)"/>
+  <ellipse cx="960" cy="540" rx="760" ry="470" fill="url(#archGlow)"/>
+  <path d="M260 950 C190 720 330 430 640 315 C910 210 1210 246 1380 385 C1530 505 1600 680 1530 950 Z" fill="none" stroke="rgba(158,226,255,.22)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M320 950 C270 735 375 485 640 385 C875 295 1160 325 1310 435 C1430 525 1490 675 1435 950 Z" fill="none" stroke="rgba(132,198,255,.13)" stroke-width="10"/>
+  <g opacity=".34">
+    <path d="M430 120 L540 980" stroke="url(#ray)" stroke-width="48"/>
+    <path d="M815 95 L900 970" stroke="url(#ray)" stroke-width="30"/>
+    <path d="M1260 125 L1360 970" stroke="url(#ray)" stroke-width="54"/>
+  </g>
+  <g fill="rgba(154,228,255,.20)">
+    <circle cx="360" cy="245" r="3.5"/><circle cx="520" cy="335" r="2.5"/><circle cx="680" cy="245" r="3"/>
+    <circle cx="780" cy="425" r="2"/><circle cx="1000" cy="285" r="3.5"/><circle cx="1180" cy="235" r="2.5"/>
+    <circle cx="1330" cy="375" r="3"/><circle cx="1520" cy="265" r="2"/><circle cx="1640" cy="430" r="3.5"/>
+    <circle cx="180" cy="520" r="3"/><circle cx="1740" cy="560" r="2.5"/><circle cx="260" cy="760" r="3"/>
+    <circle cx="1660" cy="780" r="3"/>
+  </g>
+  <g opacity=".48">
+    <path d="M80 1080 C120 900 52 800 115 690 C165 600 78 520 128 400" fill="none" stroke="rgba(38,104,151,.60)" stroke-width="16"/>
+    <path d="M250 1080 C285 930 205 815 260 700 C305 610 225 520 270 400" fill="none" stroke="rgba(41,125,148,.48)" stroke-width="12"/>
+    <path d="M1800 1080 C1760 900 1840 800 1770 690 C1715 600 1805 520 1755 400" fill="none" stroke="rgba(34,106,151,.58)" stroke-width="16"/>
+    <path d="M1620 1080 C1660 930 1580 815 1640 700 C1685 610 1600 520 1650 400" fill="none" stroke="rgba(41,125,148,.46)" stroke-width="12"/>
+  </g>
+</svg>

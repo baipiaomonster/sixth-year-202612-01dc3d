@@ -1,0 +1,11 @@
+{
+  "ack": "TASK_ACK_v6_art_story_a",
+  "thread_id": "01a2519e-711e-7313-a5ca-ca8fa3f542a5",
+  "status": "references_visually_checked_generation_pending",
+  "assets": ["story_L2.webp", "story_L3.webp", "story_L4.webp"],
+  "reference_paths": [
+    "qa_evidence/screenshots_v6_waveA/previews/hero_yangyang_sheet.5b0f99b19dcf.context.jpg",
+    "qa_evidence/screenshots_v6_waveA/previews/hero_zhaobao_sheet.5a86810ef1f0.context.jpg"
+  ],
+  "constraints": "Built-in imagegen only; one call per asset; raw originals preserved; WebP quality 91 encoding only; no code or manifest edits"
+}

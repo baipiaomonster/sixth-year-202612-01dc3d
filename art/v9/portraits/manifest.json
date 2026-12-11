@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-10T10:22:36.766Z",
+  "assets": [
+    {
+      "file": "public/art/v9/portraits/hub_cover_selfie.webp",
+      "url": "/art/v9/portraits/hub_cover_selfie.webp",
+      "bytes": 145770,
+      "sha256": "d17d0c910949d8a0503e75a3b8e40da169a2ea5c51343e4c92aadb15ed5ab4e2",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/hub_kitchen_smile.webp",
+      "url": "/art/v9/portraits/hub_kitchen_smile.webp",
+      "bytes": 152584,
+      "sha256": "9487d300555b594bfa04fcd199c49dd0101b1d82d18c5280fd8ac713165cfe25",
+      "dimensions": [
+        1279,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/l1_aquarium.webp",
+      "url": "/art/v9/portraits/l1_aquarium.webp",
+      "bytes": 127028,
+      "sha256": "f08638b5946f5934c61f3d2b788b6ba94b2eeb0fbf7c4e0779db55bab2746032",
+      "dimensions": [
+        1279,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/l2_lantern_1.webp",
+      "url": "/art/v9/portraits/l2_lantern_1.webp",
+      "bytes": 185654,
+      "sha256": "ab8770751c936e58d6747e728d14076787072f15eae9a12bd8104c913dd4b58f",
+      "dimensions": [
+        1279,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/l2_lantern_2.webp",
+      "url": "/art/v9/portraits/l2_lantern_2.webp",
+      "bytes": 188092,
+      "sha256": "899aadef31e0b949ccb5d3eb08f8fc9b592f07c1e578e84a15030d0d2dc67ce8",
+      "dimensions": [
+        1279,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/l3_spring_taihang.webp",
+      "url": "/art/v9/portraits/l3_spring_taihang.webp",
+      "bytes": 429558,
+      "sha256": "8789286e58e7255a4fd01e54ff13126c01ed23b2c305b591f3cd26a570694e67",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": "built-in GPT Image, reference-conditioned new illustration",
+      "generated": true,
+      "sourcePath": "/Users/bytedance/.codex/generated_images/01a25f60-aff7-7010-9070-87e4f1e7862b/exec-3d67bb1e-7903-40bf-a792-4fafd2dce89a.png",
+      "sourceSha256": "5a13c4b079128bca73a21b77f3aee6de427ea757c7dc2190bce6d8715761e40d",
+      "references": [
+        "public/art/v9/portraits/l1_aquarium.webp",
+        "public/art/v7/char_parents_sheet.png"
+      ],
+      "conversion": "Pillow WebP quality=92; no creative edits",
+      "prompt": "Single 16:9 Pixar-quality family portrait. Preserve the couple from l1_aquarium (clear glasses, navy knit for Yangyang; shoulder-length brown waves, clear glasses, cream knit and charcoal scarf for Zhaobao) and parents from char_parents_sheet (olive cardigan father, rust cardigan mother). Four smiling people in a modern warm-wood Spring Festival living room, no text or logos."
+    },
+    {
+      "file": "public/art/v9/portraits/l4_forest_1.webp",
+      "url": "/art/v9/portraits/l4_forest_1.webp",
+      "bytes": 330340,
+      "sha256": "2e0b783b5e3815f841c5505d8e3afa1b63ca3b57dac372a34af3364d1950ea6a",
+      "dimensions": [
+        1279,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/l4_sunroof_2.webp",
+      "url": "/art/v9/portraits/l4_sunroof_2.webp",
+      "bytes": 129548,
+      "sha256": "a60fc561348e425939d0541dc0dbe71f140a1a9229cea1cea11114421e2bf59e",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/l5_bears_2.webp",
+      "url": "/art/v9/portraits/l5_bears_2.webp",
+      "bytes": 192136,
+      "sha256": "8e553de116dd9460384fd25c82728eb11a11aafad273c4d6d05c0ce9280ec775",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/l5_dropzone_1.webp",
+      "url": "/art/v9/portraits/l5_dropzone_1.webp",
+      "bytes": 187362,
+      "sha256": "201f9c6a59e9d6f08cdce2d3928098bd1901c61ca54bf1a1f131c8ccd18478bd",
+      "dimensions": [
+        1279,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    },
+    {
+      "file": "public/art/v9/portraits/l6_glacier.webp",
+      "url": "/art/v9/portraits/l6_glacier.webp",
+      "bytes": 286684,
+      "sha256": "c9484d832f939761cf65b2aa7b0a426a44faf5d21c1e7fc466cbf28db0825e6f",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "source": "user supplied before Wave A",
+      "generated": false
+    }
+  ]
+}
